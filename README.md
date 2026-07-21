@@ -4,7 +4,7 @@ A tiny sample project used to practice the GitHub pull request workflow.
 
 ## What's here
 
-This repository containts a single Python script, `greet.py`, with one
+This repository contains a single Python script, `greet.py`, with one
 small helper function.
 
 ## Usage
